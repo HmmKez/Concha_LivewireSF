@@ -10,15 +10,16 @@ class Table extends Component
     
     public $posts;
 
-
-    public function mount()
+    public function delete($postId)
     {
-        $this->posts = Post::all();
+        $post = Post::find($postId);
+        $post->delete();
     }
     
 
     public function render()
     {
+        $this->posts = Post::all();
         return view('livewire.posts.table');
     }
 }

@@ -15,8 +15,11 @@ return new class extends Migration
             $table->id();
             $table->string('title');
             $table->text('content');
-            $table->timestamps();
 
+            // new value
+            $table->string('author');
+
+            $table->timestamps();
             $table->boolean('is_archived')->default(false);
 
         });

@@ -6,7 +6,7 @@ use App\Livewire\Settings\Profile;
 use Illuminate\Support\Facades\Route;
 use App\Livewire\Posts\Table as PostTable;
 use App\Livewire\Users\Table as UserTable;
-
+use App\Livewire\Posts\CreatePost;
 
 Route::get('/', function () {
     return view('welcome');
@@ -14,6 +14,8 @@ Route::get('/', function () {
 
 
 Route::get('post', PostTable::class)->name('posts.index');
+
+Route::get('post/create', CreatePost::class)->name('posts.create-post');
 
 Route::get('users', UserTable::class)->name('users.index');
 

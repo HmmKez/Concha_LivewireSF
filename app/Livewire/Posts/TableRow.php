@@ -14,4 +14,10 @@ class TableRow extends Component
     public function archive() {
         $this->post->update(['is_archived' => true]);
     }
+
+
+    public function delete()
+    {
+        $this->post->delete();
+    }
 }

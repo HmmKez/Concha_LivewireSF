@@ -19,8 +19,9 @@ class PostFactory extends Factory
         return [
             'title' => $this->faker->sentence,
             'content' => $this->faker->paragraph,
-            'is_archived' => false,
-            
+            // new
+            'author' => $this->faker->name(), 
+            'is_archived' => false
         ];
     }
 }
